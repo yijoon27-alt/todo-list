@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TodoList 실습</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="container">
+    <h1>TodoList</h1>
+    <p class="description">오늘 해야 할 일을 입력하고 관리해 봅니다.</p>
+
+    <form id="todoForm" class="todo-form">
+      <input 
+        type="text" 
+        id="todoInput" 
+        placeholder="할 일을 입력하세요" 
+        autocomplete="off"
+      >
+      <button type="submit">추가</button>
+    </form>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <div class="todo-stats">
+      <span>전체 <strong id="totalCount">0</strong>개</span>
+      <span class="divider">|</span>
+      <span>완료 <strong id="doneCount">0</strong>개</span>
+      <span class="divider">|</span>
+      <span>남은 일 <strong id="pendingCount">0</strong>개</span>
+    </div>
+  </main>
+
+</body>
+</html>
